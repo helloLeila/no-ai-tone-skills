@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Submit"
+  short_description: "开源 PR 标题与正文去 AI 味撰写、维护者视角双审与提交防坑"
+  default_prompt: "使用 $pr-submit 为当前改动撰写或改写 GitHub PR 标题和正文：先对齐目标仓库风格与原有底座，先肯定再讲优化，去掉中英文 AI 味与层级重复，核对实测数据口径，并输出可无损复制的完整中英文版本。"

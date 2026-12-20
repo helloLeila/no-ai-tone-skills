@@ -1,6 +1,6 @@
 ---
 name: humanwrite
-description: 用于中文或英文的笔记整理、博客输出、改稿、长文改写、评论润色和观点稿整理；适合用户明确要求去掉 AI 味、去掉套话、去掉网文腔或文案腔、保留原文重点、允许调整上下文顺序、补原文引用链接、识别常见 AI 写作模式、删除无信号过渡词、修复三法则滥用、提供改写前后对比或五十分评分的时候。
+description: 用于中文或英文的笔记整理、博客输出、改稿、长文改写、评论润色、观点稿整理以及 GitHub Pull Request（PR 标题、PR 描述、开源提交审查）去 AI 味撰写；适合用户明确要求去掉 AI 味、去掉套话、去掉网文腔或文案腔、撰写或打磨开源 PR 文案、保留原文重点、允许调整上下文顺序、补原文引用链接、识别常见 AI 写作模式、删除无信号过渡词、修复三法则滥用、提供改写前后对比或五十分评分的时候。
 ---
 
 # HumanWrite
@@ -76,6 +76,7 @@ description: 用于中文或英文的笔记整理、博客输出、改稿、长�
 18. 用户要把零散笔记整理成可读长文。
 19. 用户要把草稿整理成能发博客的版本。
 20. 用户要改 README、仓库说明、用法介绍这类说明文。
+21. 用户要写、改或审查 GitHub Pull Request（PR 标题、PR 正文、实测验证说明）并去掉中英文模型腔。
 
 ## 不适用场景
 
@@ -120,6 +121,7 @@ description: 用于中文或英文的笔记整理、博客输出、改稿、长�
 16. 给文本补充引用和链接。
 17. 保重点的重排改写。
 18. 把外部文章观点接进正文并补原文链接。
+19. GitHub 开源或团队 PR 标题与正文去 AI 味撰写、维护者视角双审与提交防坑。
 
 ## 先读这些文件
 
@@ -128,6 +130,7 @@ description: 用于中文或英文的笔记整理、博客输出、改稿、长�
 - 需要看 32 种常见 AI 写作模式时，读 [references/ai-patterns.md](references/ai-patterns.md)。
 - 需要看五十分质量评分时，读 [references/scoring.md](references/scoring.md)。
 - 用户要求问题往深处拆时，再读 [references/analysis-lenses.md](references/analysis-lenses.md)。
+- 用户要撰写、润色、审查或提交 GitHub Pull Request 时，读 [pr-submit/SKILL.md](pr-submit/SKILL.md) 和 [pr-submit/references/pr-examples-and-pitfalls.md](pr-submit/references/pr-examples-and-pitfalls.md)。
 
 ## 工作顺序
 
@@ -207,7 +210,8 @@ description: 用于中文或英文的笔记整理、博客输出、改稿、长�
 5. `references/scoring.md`
 6. `references/analysis-lenses.md`
 7. `agents/openai.yaml`
-8. `README.md`
+8. `pr-submit/SKILL.md` 与 `pr-submit/references/pr-examples-and-pitfalls.md`（PR 专项子技能）
+9. `README.md`
 
 主文件负责触发条件、改写边界、工作顺序、自检。参考文件负责展开说明。不要把所有内容都塞进一个文件。
 

@@ -1,6 +1,6 @@
 # no-ai-tone-skills
 
-`no-ai-tone-skills` 是一个去AI味改写通用技能，主要拿来整理AI生成的内容笔记成笔记或者博客，改掉 AI 生成文本里的模型腔，目前AI回复会生成海量的信息，如果不加以整理很快会过眼云烟，吐出的token也浪费了，所以这个技能帮助AI输出成笔记或者博客的口吻。
+`no-ai-tone-skills` 是一套去 AI 味写作与开源提交技能合集。根目录主技能 `humanwrite` 拿来把 AI 生成的零散内容整理成正常人写的笔记、博客或说明文；子目录 `pr-submit` 专门管 GitHub Pull Request 的标题、正文、维护者视角双审和提交防坑。
 
 这套技能更适合内容已经有了、表达还不顺的时候。原文重点要保住，顺序能理顺就理顺，正文里有引用的话，就把链接补到对应句子后面。
 
@@ -12,6 +12,7 @@
 
 - 把零散笔记整理成一篇能读的文章
 - 把博客草稿里的模型腔压下去
+- 撰写或打磨开源 GitHub PR 标题和正文，对齐目标仓库风格并核对实验数据口径
 - 保留原文判断，只整理表达和顺序
 - 给正文补来源链接
 - 做改写前后对比
@@ -24,11 +25,12 @@
 
 ## 怎么装
 
-如果你在本地用 skills，目录放进去就行。
+如果你在本地用 skills，可以把整个仓库放进去（写笔记和提 PR 都会自动按对应文件加载），也可以把里面的 `pr-submit` 单独挂成一个技能目录：
 
 ```bash
 skills/
   no-ai-tone-skills/
+  pr-submit/          # 可选：把 no-ai-tone-skills/pr-submit 单独挂出来
 ```
 
 如果你已经有技能安装器，也可以按你自己的方式挂进去。这里不绑定某一个平台的安装命令，目录结构保持完整就行。
@@ -43,6 +45,7 @@ skills/
 原文重点不要动，你可以调顺序。
 帮我把查到的文章观点补进去，并把原文链接放好。
 Rewrite this in plain English and keep the original point.
+帮我给这次改动写一版提给上游仓库的 PR 标题和正文，先看仓库原有风格，去掉中英文 AI 味，附上中文对照。
 ```
 
 我自己用的时候，先看原文到底要说什么，再把最像模型口播的句子挑出来。原文重点如果很多，就先列重点，再开始改。改的时候不追求把句子修得多漂亮，先把假、满、硬这些感觉压下去。原文里有引用，就把链接补到对应句子后面，不往文末堆一串网址。
@@ -58,15 +61,21 @@ no-ai-tone-skills/
 ├── GITHUB-LAUNCH.md
 ├── agents/
 │   └── openai.yaml
-└── references/
-    ├── ai-patterns.md
-    ├── analysis-lenses.md
-    ├── examples.md
-    ├── forbidden-phrases.md
-    └── scoring.md
+├── references/
+│   ├── ai-patterns.md
+│   ├── analysis-lenses.md
+│   ├── examples.md
+│   ├── forbidden-phrases.md
+│   └── scoring.md
+└── pr-submit/
+    ├── SKILL.md
+    ├── agents/
+    │   └── openai.yaml
+    └── references/
+        └── pr-examples-and-pitfalls.md
 ```
 
-`SKILL.md` 是主文件，触发条件、改写边界、工作顺序、自检都放在这里。`GITHUB-LAUNCH.md` 放的是发 GitHub 时直接能用的材料，像仓库名、描述、topics 和发帖文案。`agents/openai.yaml` 管展示名、短描述和默认提示词。
+根目录 `SKILL.md` 是通用去 AI 味主文件，触发条件、改写边界、工作顺序、自检都放在这里；`pr-submit/SKILL.md` 是开源 PR 提交专项技能，收了动笔前仓库调查、标题概括规则、先肯定再讲优化的分寸、实验口径拆解、英文主谓与中文回译自检，以及终端复制 4 空格缩进、单 Commit 标题截断和企业组织 OAuth 限制这些实战防坑规则。`GITHUB-LAUNCH.md` 放发 GitHub 时直接能用的材料，`agents/openai.yaml` 管展示名、短描述和默认提示词。
 
 `references` 目录放的是展开内容。`forbidden-phrases.md` 记禁用词和禁用句式，`examples.md` 放触发例子、正反例和前后对比，`ai-patterns.md` 收常见 AI 写作模式，`scoring.md` 放五十分评分体系。`analysis-lenses.md` 只有在要把问题继续往深处拆的时候才会用到。
 
