@@ -1,109 +1,70 @@
 # no-ai-tone-skills
 
-`no-ai-tone-skills` 是一套去 AI 味写作与开源提交技能合集。根目录主技能 `humanwrite` 拿来把 AI 生成的零散内容整理成正常人写的笔记、博客或说明文；子目录 `pr-submit` 专门管 GitHub Pull Request 的标题、正文、维护者视角双审和提交防坑。
+仓库里有两个可以分别安装的写作技能。HumanWrite 用于笔记、博客、技术教程、README、评论和分析稿。PR Submit 只处理 GitHub Pull Request 标题、正文和验证说明。
 
-这套技能更适合内容已经有了、表达还不顺的时候。原文重点要保住，顺序能理顺就理顺，正文里有引用的话，就把链接补到对应句子后面。
+## 两个技能
 
-中文和英文都能用，平时更适合笔记、博客、评论、说明文这类文本，公文、论文、法律条文不放在这里处理。
+| 技能 | 适用场景 | 入口文件 |
+|---|---|---|
+| HumanWrite | 中英文改稿、笔记整理、技术博客和部署实战、README 与说明文、评论和分析稿 | [humanwrite/SKILL.md](humanwrite/SKILL.md) |
+| PR Submit | GitHub PR 标题、PR 正文、验证报告、维护者风格对齐 | [pr-submit/SKILL.md](pr-submit/SKILL.md) |
 
-## 这套技能做什么
+两个技能互相独立。写博客时安装 HumanWrite。准备 PR 时安装 PR Submit。需要两类能力时分别安装两个目录。
 
-常见用法基本就是这几类：
+## 目录结构
 
-- 把零散笔记整理成一篇能读的文章
-- 把博客草稿里的模型腔压下去
-- 撰写或打磨开源 GitHub PR 标题和正文，对齐目标仓库风格并核对实验数据口径
-- 保留原文判断，只整理表达和顺序
-- 给正文补来源链接
-- 做改写前后对比
+    no-ai-tone-skills/
+    ├── README.md
+    ├── GITHUB-LAUNCH.md
+    ├── humanwrite/
+    │   ├── SKILL.md
+    │   ├── agents/
+    │   │   └── openai.yaml
+    │   └── references/
+    │       ├── ai-patterns.md
+    │       ├── analysis-lenses.md
+    │       ├── examples.md
+    │       ├── forbidden-phrases.md
+    │       ├── scoring.md
+    │       └── tutorial.md
+    └── pr-submit/
+        ├── SKILL.md
+        ├── agents/
+        │   └── openai.yaml
+        └── references/
+            └── pr-examples-and-pitfalls.md
 
-如果只是查资料，不改文字，这套技能就用不上。
+仓库根目录只放项目说明和发布资料，不是技能入口。两个技能目录分别以自己的 SKILL.md 为入口。
 
-## 适合什么文本
+agents/openai.yaml 是技能客户端识别的界面元数据，包含显示名称、短介绍和默认提示语。它不存放要执行的 Agent，也不属于写作规则。为兼容技能客户端，保留约定的 agents/ 路径。
 
-笔记、博客草稿、技术总结、评论、说明文、知识库草稿都适合。英文笔记和英文博客草稿也可以直接用。英文场景里，常见问题通常是句子太像演讲稿，空提示词太多，或者品牌文案味太重。
+### HumanWrite 参考资料
 
-## 怎么装
+- forbidden-phrases.md 按语义识别套话、空转折和容易误伤原意的句式。
+- ai-patterns.md 记录常见机器写作模式及处理方式。
+- examples.md 提供改写、局部润色和引用边界示例。
+- analysis-lenses.md 用于需要深入分析的稿件。
+- scoring.md 定义五十分文本评分标准。
+- tutorial.md 说明技术博客和部署教程的操作顺序、命令注释、输出判断与复现检查。
 
-如果你在本地用 skills，可以把整个仓库放进去（写笔记和提 PR 都会自动按对应文件加载），也可以把里面的 `pr-submit` 单独挂成一个技能目录：
+PR Submit 的专项案例位于 pr-submit/references/pr-examples-and-pitfalls.md。
 
-```bash
-skills/
-  no-ai-tone-skills/
-  pr-submit/          # 可选：把 no-ai-tone-skills/pr-submit 单独挂出来
-```
+## 安装
 
-如果你已经有技能安装器，也可以按你自己的方式挂进去。这里不绑定某一个平台的安装命令，目录结构保持完整就行。
+每个技能目录都是一个独立安装单元。安装时复制对应目录，保留其中的 SKILL.md、agents 和 references。
 
-## 怎么用
+Codex 中的安装位置示例：
 
-直接这样用就行：
+    ~/.codex/skills/humanwrite/SKILL.md
+    ~/.codex/skills/pr-submit/SKILL.md
 
-```text
-帮我把这段笔记整理成一篇能发博客的版本。
-帮我去掉这段中文里的 AI 味，保留原意。
-原文重点不要动，你可以调顺序。
-帮我把查到的文章观点补进去，并把原文链接放好。
-Rewrite this in plain English and keep the original point.
-帮我给这次改动写一版提给上游仓库的 PR 标题和正文，先看仓库原有风格，去掉中英文 AI 味，附上中文对照。
-```
+只写博客时安装 humanwrite/。只写 PR 时安装 pr-submit/。客户端加载后，按技能名称调用对应能力。
 
-我自己用的时候，先看原文到底要说什么，再把最像模型口播的句子挑出来。原文重点如果很多，就先列重点，再开始改。改的时候不追求把句子修得多漂亮，先把假、满、硬这些感觉压下去。原文里有引用，就把链接补到对应句子后面，不往文末堆一串网址。
+## 使用示例
 
-## 文件怎么分
+    帮我把这段笔记整理成一篇能发博客的版本。
+    帮我去掉这段中文里的 AI 味，保留原意。
+    用 HumanWrite 写一篇本地部署教程，把每条命令和预期输出说清楚。
+    使用 PR Submit 为当前改动撰写 PR 标题和正文，并核对验证结果。
 
-目录不复杂，主要是把规则拆开，后面好改。
-
-```text
-no-ai-tone-skills/
-├── SKILL.md
-├── README.md
-├── GITHUB-LAUNCH.md
-├── agents/
-│   └── openai.yaml
-├── references/
-│   ├── ai-patterns.md
-│   ├── analysis-lenses.md
-│   ├── examples.md
-│   ├── forbidden-phrases.md
-│   └── scoring.md
-└── pr-submit/
-    ├── SKILL.md
-    ├── agents/
-    │   └── openai.yaml
-    └── references/
-        └── pr-examples-and-pitfalls.md
-```
-
-根目录 `SKILL.md` 是通用去 AI 味主文件，触发条件、改写边界、工作顺序、自检都放在这里；`pr-submit/SKILL.md` 是开源 PR 提交专项技能，收了动笔前仓库调查、标题概括规则、先肯定再讲优化的分寸、实验口径拆解、英文主谓与中文回译自检，以及终端复制 4 空格缩进、单 Commit 标题截断和企业组织 OAuth 限制这些实战防坑规则。`GITHUB-LAUNCH.md` 放发 GitHub 时直接能用的材料，`agents/openai.yaml` 管展示名、短描述和默认提示词。
-
-`references` 目录放的是展开内容。`forbidden-phrases.md` 记禁用词和禁用句式，`examples.md` 放触发例子、正反例和前后对比，`ai-patterns.md` 收常见 AI 写作模式，`scoring.md` 放五十分评分体系。`analysis-lenses.md` 只有在要把问题继续往深处拆的时候才会用到。
-
-## 这套技能现在管到什么程度
-
-现在已经把几层东西拆开了：
-
-- 禁用词和禁用句式
-- 常见 AI 写作模式
-- README 和说明文的特殊约束
-- 小标题写法与章节编号（小标题用陈述句，多章节长文保留 `一、二、三` 编号）
-- 技术部署类文章开篇的硬件与环境铺垫
-- 小节内部的因果连贯（段内一句接一句，别一句一个点）
-- 贴着原文改（框架可重排，原文通顺的句子原样保留）
-- 术语首次出现的一句白话解释，以及长代码块、完整命令的逐行说明
-- 50 个触发例子
-- 五十分评分
-- 深度分析视角
-
-这套规则管的不只是句子顺不顺，也会处理说明文里那种整齐口播感、硬分类句、反转句和空过渡词，以及问题式小标题、生词不加解释、代码块只贴不讲这些写法。
-
-## 参考过的项目
-
-README 的结构，我参考过一些同类仓库，主要看它们怎么摆项目简介、安装、用法和文件说明。你刚提到的 [Humanizer-zh](https://github.com/op7418/Humanizer-zh) 这一版有几个地方值得学：首页第一屏比较直，安装和使用说明放得靠前，文件说明也比较完整。我把这些结构上的优点吸收进来了，没有照着它的口气写。
-
-另外也看过这些：
-
-- [Aboudjem/humanizer-skill](https://github.com/Aboudjem/humanizer-skill)
-- [blader/humanizer](https://github.com/blader/humanizer/blob/main/SKILL.md)
-- [labarba/sciwrite](https://github.com/labarba/sciwrite)
-- [openclaw/skills docs-style](https://github.com/openclaw/skills/blob/main/skills/anderskev/docs-style/SKILL.md)
+只查事实、不需要改写时，直接提问即可。

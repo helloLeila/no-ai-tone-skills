@@ -4,23 +4,23 @@
 
 ## 仓库名
 
-`humanwrite`
+`no-ai-tone-skills`
 
 ## 标题
 
-`HumanWrite`
+`HumanWrite + PR Submit`
 
 ## 副标题
 
-Turn rough notes and AI drafts into natural Chinese or English.
+Two independent writing skills for natural Chinese and English writing and GitHub PRs.
 
 ## 中文简介
 
-把零散笔记、博客草稿和 AI 初稿整理成更自然的中文或英文，保留重点，允许调顺序，支持补原文链接。
+两个独立的中英文写作技能：HumanWrite 处理笔记、博客、技术教程、README、评论和分析稿；PR Submit 处理 GitHub PR 标题、正文和验证说明。保留原意，梳理逻辑与背景，核对引用和操作步骤。
 
 ## GitHub Description
 
-Bilingual rewrite skill for notes cleanup, blog drafting, and AI-tone removal. Keeps key points, supports source-link alignment, and works in Chinese and English.
+中英文去 AI 味写作技能合集，包含 HumanWrite 和 PR Submit，适用于笔记整理、技术博客与部署教程、README、评论分析及 GitHub PR。保留原意与作者语气，梳理背景逻辑、突出重点、核对引用，并补全可复现的操作步骤。
 
 ## Topics
 
@@ -44,7 +44,7 @@ Rewrite rough notes and AI drafts into natural Chinese or English.
 
 ### 中文版
 
-开了一个自己一直在用的写作技能：`HumanWrite`。
+开了一个自己一直在用的写作技能：`HumanWrite + PR Submit`。
 
 它不做花哨的写作包装，主要做三件事：
 
@@ -57,7 +57,7 @@ Rewrite rough notes and AI drafts into natural Chinese or English.
 
 ### English
 
-I just open-sourced a writing skill I actually use: `HumanWrite`.
+I just open-sourced a writing skill I actually use: `HumanWrite + PR Submit`.
 
 It focuses on three practical jobs:
 

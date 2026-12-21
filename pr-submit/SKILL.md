@@ -14,7 +14,7 @@ description: 用于撰写、润色、审查和提交 GitHub 开源或团队 Pull
 
 ## 先读这些文件
 
-- 每次都读主仓库的 [../references/forbidden-phrases.md](../references/forbidden-phrases.md)，守住禁用词和禁用句式底线。
+- 每次都读主仓库的 [../humanwrite/references/forbidden-phrases.md](../humanwrite/references/forbidden-phrases.md)，守住禁用词和禁用句式底线。
 - 写 PR 标题、开头过渡、Summary 分点、实验验证和检查 GitHub 提交坑时，读 [references/pr-examples-and-pitfalls.md](references/pr-examples-and-pitfalls.md)。
 
 ## 动笔前必查

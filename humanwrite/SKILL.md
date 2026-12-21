@@ -94,6 +94,6 @@ description: 整理中英文笔记、写技术博客和部署实战，润色 REA
 - 写部署实战、操作教程、含命令的 README，先读[技术教程](references/tutorial.md)。
 - 分析稿需要深入时读[分析视角](references/analysis-lenses.md)，从具体场景追到原因、后果和可执行的判断。
 - 查文风问题时参考[常见模式](references/ai-patterns.md)和[改写示例](references/examples.md)。用户要对比时展示关键改动，要打分时按[五十分量表](references/scoring.md)评分。
-- 写或审查 PR 时读[PR 工作流](pr-submit/SKILL.md)和[案例](pr-submit/references/pr-examples-and-pitfalls.md)。提交或发布按用户授权执行。
+- 写或审查 PR 时读[PR 工作流](../pr-submit/SKILL.md)和[案例](../pr-submit/references/pr-examples-and-pitfalls.md)。提交或发布按用户授权执行。
 
 默认直接交付成稿。修改文件后核对最终版本，简报改动、验证结果和影响使用的缺口。
