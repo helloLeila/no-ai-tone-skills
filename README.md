@@ -83,9 +83,9 @@ cp -R scene-explain/. ~/.agents/skills/scene-explain/
     $scene-explain 为什么查到了十条制度，还是没说打车要交哪些材料？
     场景拆解：酒店查询失败后，谁决定重试还是换一个查询渠道？
     源码讲解：跟着一次登录请求，看看 401 响应在哪里处理。
-    技术文档设计：写一份会话过期后如何恢复申请草稿的技术方案。
+    技术文档设计：把 Agent 何时重规划、何时直接重试写进计划，画出流程并补充验收条件。
 
-想看实际回答，可以从 [知识检索为什么漏答](scene-explain/SKILL.md) 开始，或阅读 [技术文档设计、源码讲解、重规划、并发和研发计划的五组完整示范](scene-explain/references/examples.md)。
+想看实际回答，可以从 [知识检索为什么漏答](scene-explain/SKILL.md) 开始，也可以直接看 [研发计划原文节选与四组讲解示例](scene-explain/references/examples.md)。第一节从“是拒绝新计划的时候才会重规划吗？”讲到触发条件、流程图和验收清单。
 
 ## 可选的全局指令
 
