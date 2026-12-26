@@ -28,8 +28,10 @@
     │       └── tutorial.md
     ├── scene-explain/
     │   ├── SKILL.md
-    │   └── agents/
-    │       └── openai.yaml
+    │   ├── agents/
+    │   │   └── openai.yaml
+    │   └── references/
+    │       └── examples.md
     └── pr-submit/
         ├── SKILL.md
         ├── agents/
@@ -82,6 +84,8 @@ cp -R scene-explain/. ~/.agents/skills/scene-explain/
     场景拆解：酒店查询失败后，谁决定重试还是换一个查询渠道？
     源码讲解：跟着一次登录请求，看看 401 响应在哪里处理。
     技术文档设计：写一份会话过期后如何恢复申请草稿的技术方案。
+
+想看实际回答，可以从 [知识检索为什么漏答](scene-explain/SKILL.md) 开始，或阅读 [技术文档设计、源码讲解、重规划、并发和研发计划的五组完整示范](scene-explain/references/examples.md)。
 
 ## 可选的全局指令
 
