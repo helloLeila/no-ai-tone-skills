@@ -85,7 +85,7 @@ cp -R scene-explain/. ~/.agents/skills/scene-explain/
     源码讲解：跟着一次登录请求，看看 401 响应在哪里处理。
     技术文档设计：把 Agent 何时重规划、何时直接重试写进计划，画出流程并补充验收条件。
 
-想看实际回答，可以从 [知识检索为什么漏答](scene-explain/SKILL.md) 开始，也可以直接看 [研发计划原文节选与四组讲解示例](scene-explain/references/examples.md)。第一节从“是拒绝新计划的时候才会重规划吗？”讲到触发条件、流程图和验收清单。
+例子：[员工问深圳出差打车怎么报销、餐费补多少，Agent 和 RAG 怎么分工？](scene-explain/references/examples.md) 从行政同事查制度的过程，讲到首次查询、缺项补查、研发顺序和验收方法。
 
 ## 可选的全局指令
 
