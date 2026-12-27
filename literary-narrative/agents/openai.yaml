@@ -1,0 +1,4 @@
+interface:
+  display_name: "文学性叙事"
+  short_description: "写个人散文、回忆随笔和纪录片旁白，沿用作者自己的观察和语气"
+  default_prompt: "请用 $literary-narrative 润色这段个人叙述，结合上下文保留我的原意和语气，让感受从具体经历里自然显现。"

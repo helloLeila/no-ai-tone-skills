@@ -8,19 +8,19 @@
 
 ## 标题
 
-`HumanWrite + PR Submit`
+`HumanWrite · PR Submit · Scene Explain · Literary Narrative`
 
 ## 副标题
 
-Two independent writing skills for natural Chinese and English writing and GitHub PRs.
+Four writing skills for editing, pull requests, technical explanations and personal storytelling.
 
 ## 中文简介
 
-两个独立的中英文写作技能：HumanWrite 处理笔记、博客、技术教程、README、评论和分析稿；PR Submit 处理 GitHub PR 标题、正文和验证说明。保留原意，梳理逻辑与背景，核对引用和操作步骤。
+四个写作技能可以分别安装。HumanWrite 整理笔记、润色文章，PR Submit 撰写 GitHub PR 和验证说明，Scene Explain 从具体场景讲解技术。Literary Narrative 用于个人散文和纪录片旁白，保留作者自己的观察和语气。
 
 ## GitHub Description
 
-中英文去 AI 味写作技能合集，包含 HumanWrite 和 PR Submit，适用于笔记整理、技术博客与部署教程、README、评论分析及 GitHub PR。保留原意与作者语气，梳理背景逻辑、突出重点、核对引用，并补全可复现的操作步骤。
+中英文写作技能合集，包含 HumanWrite、PR Submit、Scene Explain 和 Literary Narrative，适用于文章改写、GitHub PR、技术讲解、个人散文和纪录片旁白。
 
 ## Topics
 
@@ -37,32 +37,16 @@ Two independent writing skills for natural Chinese and English writing and GitHu
 
 ## Social Preview 文案
 
-HumanWrite  
-Rewrite rough notes and AI drafts into natural Chinese or English.
+no-ai-tone-skills
+
+Edit drafts, write pull requests, explain code and tell personal stories.
 
 ## 发布帖短文案
 
 ### 中文版
 
-开了一个自己一直在用的写作技能：`HumanWrite + PR Submit`。
-
-它不做花哨的写作包装，主要做三件事：
-
-1. 把零散笔记整理成能读的文字
-2. 把博客草稿里的 AI 味压下去
-3. 保留原文重点，按需要补原文链接
-
-中文和英文都能用。  
-如果你也在整理笔记、写博客、改 AI 草稿，应该会用得上。
+`no-ai-tone-skills` 新增了第四个技能 Literary Narrative。写个人散文和纪录片旁白时，它会先读前后文，看看作者记住了哪些细节、后来又怎样理解那一刻。原有的 HumanWrite、PR Submit 和 Scene Explain 也可以单独安装。
 
 ### English
 
-I just open-sourced a writing skill I actually use: `HumanWrite + PR Submit`.
-
-It focuses on three practical jobs:
-
-1. clean up rough notes
-2. remove obvious AI tone from blog drafts
-3. keep key points and align source links
-
-It works in both Chinese and English.
+Literary Narrative is the fourth skill in `no-ai-tone-skills`. It helps shape personal essays and documentary narration around what the author noticed at the time and how they remember it now. You can install it independently of HumanWrite, PR Submit and Scene Explain.

@@ -91,6 +91,7 @@ description: 整理中英文笔记、写技术博客和部署实战，润色 REA
 
 ## 按任务选用
 
+- 个人散文、回忆随笔和纪录片旁白需要文学性叙事时，优先使用已安装的 `$literary-narrative`。单独安装 HumanWrite 时，沿用作者认可的上下文和具体感受，按完整语意组织句子，技术稿的结论、加粗和段尾总结规则仅用于相应文体。
 - 写部署实战、操作教程、含命令的 README，先读[技术教程](references/tutorial.md)。
 - 分析稿需要深入时读[分析视角](references/analysis-lenses.md)，从具体场景追到原因、后果和可执行的判断。
 - 查文风问题时参考[常见模式](references/ai-patterns.md)和[改写示例](references/examples.md)。用户要对比时展示关键改动，要打分时按[五十分量表](references/scoring.md)评分。

@@ -1,6 +1,6 @@
 # no-ai-tone-skills
 
-三个技能可以分别安装。改写文章用 HumanWrite，准备 GitHub PR 用 PR Submit，讲解技术或设计技术文档用 Scene Explain。
+四个技能可以分别安装。改写文章用 HumanWrite，准备 GitHub PR 用 PR Submit，讲解技术或设计技术文档用 Scene Explain，写个人散文和纪录片旁白用 Literary Narrative。
 
 ## 技能选择
 
@@ -9,12 +9,17 @@
 | HumanWrite | 中英文改稿、笔记整理、技术博客和部署实战、README 与说明文、评论和分析稿 | [humanwrite/SKILL.md](humanwrite/SKILL.md) |
 | PR Submit | GitHub PR 标题、PR 正文、验证报告、维护者风格对齐 | [pr-submit/SKILL.md](pr-submit/SKILL.md) |
 | Scene Explain | 场景讲解、源码调用链、技术文档设计、架构方案与故障分析 | [scene-explain/SKILL.md](scene-explain/SKILL.md) |
+| Literary Narrative | 个人散文、回忆随笔、纪录片独白、电影旁白和叙事字幕 | [literary-narrative/SKILL.md](literary-narrative/SKILL.md) |
 
 ## 目录结构
 
     no-ai-tone-skills/
     ├── README.md
     ├── GITHUB-LAUNCH.md
+    ├── literary-narrative/
+    │   ├── SKILL.md
+    │   └── agents/
+    │       └── openai.yaml
     ├── humanwrite/
     │   ├── SKILL.md
     │   ├── agents/
@@ -63,6 +68,7 @@ Codex 中的安装位置示例：
     ~/.codex/skills/humanwrite/SKILL.md
     ~/.codex/skills/pr-submit/SKILL.md
     ~/.agents/skills/scene-explain/SKILL.md
+    ~/.agents/skills/literary-narrative/SKILL.md
 
 在仓库根目录运行以下命令即可为当前用户安装 Scene Explain。已有同名目录时命令会停止，方便先检查本地版本。
 
@@ -74,12 +80,21 @@ cp -R scene-explain/. ~/.agents/skills/scene-explain/
 
 打开新的 Codex 会话，输入 `$scene-explain` 加上问题，或直接描述技术文档设计需求。
 
+安装 Literary Narrative 时，在仓库根目录运行以下命令。
+
+```sh
+mkdir -p ~/.agents/skills &&
+mkdir ~/.agents/skills/literary-narrative &&
+cp -R literary-narrative/. ~/.agents/skills/literary-narrative/
+```
+
 ## 使用示例
 
     帮我把这段笔记整理成一篇能发博客的版本。
     帮我去掉这段中文里的 AI 味，保留原意。
     用 HumanWrite 写一篇本地部署教程，把每条命令和预期输出说清楚。
     使用 PR Submit 为当前改动撰写 PR 标题和正文，并核对验证结果。
+    $literary-narrative 请读一下前后的字幕，把这段回忆写成自然连贯的第一人称独白，保留我看到的细节。
     $scene-explain 为什么查到了十条制度，还是没说打车要交哪些材料？
     场景拆解：酒店查询失败后，谁决定重试还是换一个查询渠道？
     源码讲解：跟着一次登录请求，看看 401 响应在哪里处理。
